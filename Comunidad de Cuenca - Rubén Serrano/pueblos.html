@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pueblos</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+<header>
+    <h1>Pueblos de Interés</h1>
+    <div class="top-dropdown">
+        <button class="top-dropdown-btn">☰</button>
+        <ul class="top-dropdown-menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="gastronomia.html">Gastronomía</a></li>
+            <li><a href="pueblos.html">Pueblos</a></li>
+        </ul>
+    </div>
+    <nav>
+        <div class="menu-btn">☰</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Sitios</a></li>
+            <li><a href="gastronomia.html">Gastronomía</a></li>
+            <li><a href="pueblos.html">Pueblos</a></li>
+            <li><button id="btn-login">Acceder</button></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="contenedor">
+    <article class="card">
+        <h3>Quintanar del Rey</h3>
+        <p>Destaca su cooperativa de vino San Isidro.</p>
+        <button class="fav-btn" data-item="Quintanar del Rey">Guardar</button>
+    </article>
+
+    <article class="card">
+        <h3>Tobarra</h3>
+        <p>Pueblo con tradición musical y cultural destacada.</p>
+        <button class="fav-btn" data-item="Tobarra">Guardar</button>
+    </article>
+
+    <article class="card">
+        <h3>La Roda</h3>
+        <p>Famosa por sus miguelitos y gastronomía local.</p>
+        <button class="fav-btn" data-item="La Roda">Guardar</button>
+    </article>
+</section>
+
+<!-- Modal -->
+<div id="modal-login" class="modal">
+    <div class="modal-contenido">
+        <h3>Iniciar sesión</h3>
+        <input type="text" id="user" placeholder="Usuario">
+        <input type="password" id="pass" placeholder="Contraseña">
+        <button id="guardar-usuario">Entrar</button>
+        <button id="cerrar-modal">Cerrar</button>
+    </div>
+</div>
+
+<script src="../js/script.js"></script>
+</body>
+</html>
