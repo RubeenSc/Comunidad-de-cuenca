@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pueblos</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <header>
+    <h1>Pueblos en Cuenca y alrededores</h1>
+    <div class="top-dropdown">
+        <button class="top-dropdown-btn">☰</button>
+        <ul class="top-dropdown-menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="gastronomia.html">Gastronomía</a></li>
+            <li><a href="pueblos.html">Pueblos</a></li>
+        </ul>
+    </div>
+</header>
+
+<section class="contenedor">
+    <article class="card">
+        <h3>Quintanar del Rey</h3>
+        <p>Destaca su cooperativa de vino San Isidro.</p>
+        <button class="fav-btn" data-item="Quintanar del Rey">Guardar</button>
+    </article>
+    <article class="card">
+        <h3>Alarcón</h3>
+        <p>Impresionante por su castillo medieval y las vistas sobre el río Júcar.</p>
+        <button class="fav-btn" data-item="Alarcón">Guardar</button>
+    </article>
+
+    <article class="card">
+        <h3>Belmonte</h3>
+        <p>Conocido por su imponente castillo y su rica historia medieval.</p>
+        <button class="fav-btn" data-item="Belmonte">Guardar</button>
+    </article>
+
+    <article class="card">
+        <h3>Tobarra</h3>
+        <p>Pueblo con tradición musical y cultural destacada.</p>
+        <button class="fav-btn" data-item="Tobarra">Guardar</button>
+    </article>
+
+    <article class="card">
+        <h3>La Roda</h3>
+        <p>Famosa por sus miguelitos y gastronomía local.</p>
+        <button class="fav-btn" data-item="La Roda">Guardar</button>
+    </article>
+</section>
+    
+    
+
+<div id="modal-detail" class="modal">
+    <div class="modal-contenido detail">
+        
+        <img id="detail-img" src="" alt="">
+        <h3 id="detail-title"></h3>
+        <p id="detail-text"></p>
+        <button id="detail-save" class="fav-btn">Guardar</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

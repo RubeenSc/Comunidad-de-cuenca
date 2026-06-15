@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuenca - Inicio</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <header>
+    <h1>Descubre Cuenca</h1>
+    <div class="top-dropdown">
+        <button class="top-dropdown-btn">☰</button>
+        <ul class="top-dropdown-menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="gastronomia.html">Gastronomía</a></li>
+            <li><a href="pueblos.html">Pueblos</a></li>
+        </ul>
+    </div>
+
+</header>
+
+<section class="hero">
+    <h2>Sitios para visitar</h2>
+    <p>Rutas naturales y lugares turísticos destacados.</p>
+</section>
+
+<section class="contenedor">
+    <article class="card">
+        <h3>Ruta del Ventano del Diablo</h3>
+        <div class="img-container">
+            <figure>
+                <img alt="Ruta del Ventano del Diablo" src="img/ruta del diablo.jpg">
+            </figure>
+        </div>
+        <button class="fav-btn" data-item="Ventano del Diablo">Guardar</button>
+    </article>
+
+    <article class="card">
+        <h3>Callejones de Las Majadas</h3>
+        <div class="img-container">
+            <figure>
+                <img alt="Callejones de Las Majadas" src="img/callejones de majadas.jpg">
+            </figure>
+        </div>
+        <button class="fav-btn" data-item="Callejones de Las Majadas">Guardar</button>
+    </article>
+
+    <article class="card">
+        <h3>Casas Colgadas</h3>
+        <div class="img-container">
+            <figure>
+                <img alt="Casas Colgadas" src="img/casas colgadas.avif">
+            </figure>
+        </div>
+        <button class="fav-btn" data-item="Casas Colgadas">Guardar</button>
+    </article>
+</section>
+
+    
+
+    <div id="modal-detail" class="modal">
+        <div class="modal-contenido detail">
+        
+            <img id="detail-img" src="" alt="">
+            <h3 id="detail-title"></h3>
+            <p id="detail-text"></p>
+            <button id="detail-save" class="fav-btn">Guardar</button>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>

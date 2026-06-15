@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gastronomía</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Gastronomía Manchega</h1>
+        <div class="top-dropdown">
+            <button class="top-dropdown-btn">☰</button>
+            <ul class="top-dropdown-menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="gastronomia.html">Gastronomía</a></li>
+                <li><a href="pueblos.html">Pueblos</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="content">
+            <h2>Gastronomía Manchega</h2>
+
+            <article class="card">
+                <h3>Migas Manchegas</h3>
+                <p>Plato tradicional elaborado con pan, panceta, aceite y ajos.</p>
+                <div class="img-container">
+                    <figure>
+                        <img alt="Migas Manchegas" src="img/migas.jpg">
+                    </figure>
+                </div>
+            </article>
+
+            <article class="card">
+                <h3>Ajo en Mortero</h3>
+                <p>Preparación típica con ajo, huevo y aceite, machacado a mano.</p>
+                <div class="img-container">
+                    <figure>
+                        <img alt="Ajo en Mortero" src="img/ajo.png">
+                    </figure>
+                </div>
+            </article>
+
+            <article class="card">
+                <h3>Tripillas</h3>
+                <p>Plato tradicional de la zona, muy ligado a festividades populares.</p>
+                <div class="img-container">
+                    <figure>
+                        <img alt="Tripillas" src="img/tripillas o zarajos.jpg">
+                    </figure>
+                </div>
+            </article>
+
+            <h3>Clima y Producto Local</h3>
+            <canvas id="climaChart"></canvas>
+        </section>
+    </main>
+
+    <footer>
+        <p>Proyecto Ciudad – Diseño Web</p>
+    </footer>
+
+    
+
+    <div id="modal-detail" class="modal">
+        <div class="modal-contenido detail">
+            
+            <img id="detail-img" src="" alt="">
+            <h3 id="detail-title"></h3>
+            <p id="detail-text"></p>
+            <button id="detail-save" class="fav-btn">Guardar</button>
+        </div>
+    </div>
+
+    <script>
+        const ctx = document.getElementById('climaChart');
+        new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun'],
+                datasets: [{
+                    label: 'Temperatura media (°C)',
+                    data: [5, 8, 12, 15, 20, 25]
+                }]
+            }
+        });
+    </script>
+</body>
+</html>
